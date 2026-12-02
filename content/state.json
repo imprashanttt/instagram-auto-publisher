@@ -42,7 +42,8 @@
     "g02-oneliners",
     "g03-cheatsheet",
     "g04-automation",
-    "g05-dorks"
+    "g05-dorks",
+    "g06-nuclei"
   ],
   "log": [
     {
@@ -301,6 +302,12 @@
       "type": "carousel",
       "media_id": "18042398324855414",
       "at": "2026-12-01T04:05:28Z"
+    },
+    {
+      "id": "g06-nuclei",
+      "type": "carousel",
+      "media_id": "18108791066206819",
+      "at": "2026-12-02T11:57:14Z"
     }
   ]
 }
