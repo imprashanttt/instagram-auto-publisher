@@ -43,7 +43,8 @@
     "g03-cheatsheet",
     "g04-automation",
     "g05-dorks",
-    "g06-nuclei"
+    "g06-nuclei",
+    "g07-gtfobins"
   ],
   "log": [
     {
@@ -308,6 +309,12 @@
       "type": "carousel",
       "media_id": "18108791066206819",
       "at": "2026-12-02T11:57:14Z"
+    },
+    {
+      "id": "g07-gtfobins",
+      "type": "carousel",
+      "media_id": "17889684027503908",
+      "at": "2026-12-03T16:01:30Z"
     }
   ]
 }
