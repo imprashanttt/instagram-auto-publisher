@@ -45,7 +45,8 @@
     "g05-dorks",
     "g06-nuclei",
     "g07-gtfobins",
-    "g08-burpext"
+    "g08-burpext",
+    "g09-automate-ig"
   ],
   "log": [
     {
@@ -322,6 +323,12 @@
       "type": "carousel",
       "media_id": "18021312095744714",
       "at": "2026-12-04T21:35:22Z"
+    },
+    {
+      "id": "g09-automate-ig",
+      "type": "reel",
+      "media_id": "18106700717040083",
+      "at": "2026-12-05T21:27:12Z"
     }
   ]
 }
