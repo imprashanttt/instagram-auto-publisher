@@ -46,7 +46,8 @@
     "g06-nuclei",
     "g07-gtfobins",
     "g08-burpext",
-    "g09-automate-ig"
+    "g09-automate-ig",
+    "g10-redteam"
   ],
   "log": [
     {
@@ -329,6 +330,12 @@
       "type": "reel",
       "media_id": "18106700717040083",
       "at": "2026-12-05T21:27:12Z"
+    },
+    {
+      "id": "g10-redteam",
+      "type": "carousel",
+      "media_id": "17979478878150957",
+      "at": "2026-12-06T21:27:04Z"
     }
   ]
 }
